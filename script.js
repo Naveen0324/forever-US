@@ -207,8 +207,7 @@ surpriseButton.addEventListener("click", () => {
 
 const musicToggle = document.getElementById("musicToggle");
 
-const backgroundMusic = new Audio("music.mp3");
-
+const backgroundMusic = new Audio("assets/music.mp3");
 backgroundMusic.loop = true;
 backgroundMusic.volume = 0.35;
 
