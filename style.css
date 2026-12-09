@@ -893,3 +893,63 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+
+/* Memory text animation */
+.gallery-item p {
+    color: #684b91;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.8;
+    text-align: center;
+    padding: 18px 15px;
+    margin: 0;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.85),
+        rgba(225,215,255,0.75)
+    );
+
+    border-radius: 0 0 18px 18px;
+
+    animation: memoryFade 1.2s ease both;
+
+    transition: all 0.4s ease;
+}
+
+/* Fade and slide animation */
+@keyframes memoryFade {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hover effect */
+.gallery-item:hover p {
+    color: #9b4fc5;
+    transform: translateY(-5px);
+    text-shadow: 0 3px 12px rgba(155, 79, 197, 0.25);
+}
+
+/* Floating hearts decoration */
+.gallery-item p::after {
+    content: " ♡";
+    color: #d77bdc;
+    font-size: 22px;
+    display: inline-block;
+    animation: heartFloat 2s ease-in-out infinite;
+}
+
+@keyframes heartFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-6px);
+    }
+}
